@@ -1,7 +1,7 @@
 {
-  "target_date": "2026-12-02",
-  "target_date_str": "2026年12月02日",
-  "announced_date": "2026-12-02",
+  "target_date": "2026-12-03",
+  "target_date_str": "2026年12月03日",
+  "announced_date": "2026-12-03",
   "tweeted": [
     {
       "time": "05:00",
@@ -19,17 +19,17 @@
     },
     {
       "time": "11:00",
-      "caster": "田辺 真南葉",
+      "caster": "青原 桃香",
       "status": "confirmed",
       "program": "ウェザーニュースLiVE・コーヒータイム",
-      "profile_url": "https://weathernews.jp/wnl/caster/tanabe.html"
+      "profile_url": "https://weathernews.jp/wnl/caster/aohara.html"
     },
     {
       "time": "14:00",
-      "caster": "岡本 結子 リサ",
+      "caster": "田辺 真南葉",
       "status": "confirmed",
       "program": "ウェザーニュースLiVE・アフタヌーン",
-      "profile_url": "https://weathernews.jp/wnl/caster/okamoto.html"
+      "profile_url": "https://weathernews.jp/wnl/caster/tanabe.html"
     },
     {
       "time": "17:00",
@@ -48,45 +48,34 @@
   ],
   "full": [
     {
-      "time": "00:00",
-      "program": "ウェザーニュースLiVE",
-      "caster": null
-    },
-    {
       "time": "05:00",
       "program": "ウェザーニュースLiVE・モーニング",
-      "caster": "松本 真央",
-      "youtube": "https://youtu.be/7m43vvi8cSg"
+      "caster": "松本 真央"
     },
     {
       "time": "08:00",
       "program": "ウェザーニュースLiVE・サンシャイン",
-      "caster": "魚住 茉由",
-      "youtube": "https://youtu.be/GA3nC32aKL8"
+      "caster": "魚住 茉由"
     },
     {
       "time": "11:00",
       "program": "ウェザーニュースLiVE・コーヒータイム",
-      "caster": "田辺 真南葉",
-      "youtube": "https://youtu.be/KIU0JbU4WQo"
+      "caster": "青原 桃香"
     },
     {
       "time": "14:00",
       "program": "ウェザーニュースLiVE・アフタヌーン",
-      "caster": "岡本 結子 リサ",
-      "youtube": "https://youtu.be/LhA1T2TkPZw"
+      "caster": "田辺 真南葉"
     },
     {
       "time": "17:00",
       "program": "ウェザーニュースLiVE・イブニング",
-      "caster": "戸北 美月",
-      "youtube": "https://youtu.be/J3ATmLFt9-Q"
+      "caster": "戸北 美月"
     },
     {
       "time": "20:00",
       "program": "ウェザーニュースLiVE・ムーン",
-      "caster": "小林 李衣奈",
-      "youtube": "https://youtu.be/cvoxXa13cV4"
+      "caster": "小林 李衣奈"
     },
     {
       "time": "23:00",
@@ -94,5 +83,5 @@
       "caster": null
     }
   ],
-  "timestamp": "2026-12-02T20:00:06.999517+09:00"
+  "timestamp": "2026-12-02T21:02:23.028688+09:00"
 }
