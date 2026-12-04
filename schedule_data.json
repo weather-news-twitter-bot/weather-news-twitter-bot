@@ -1,7 +1,7 @@
 {
-  "target_date": "2026-12-04",
-  "target_date_str": "2026年12月04日",
-  "announced_date": "2026-12-04",
+  "target_date": "2026-12-05",
+  "target_date_str": "2026年12月05日",
+  "announced_date": "2026-12-05",
   "tweeted": [
     {
       "time": "05:00",
@@ -19,72 +19,63 @@
     },
     {
       "time": "11:00",
-      "caster": "福吉 貴文",
-      "status": "confirmed",
-      "program": "ウェザーニュースLiVE・コーヒータイム",
-      "profile_url": "https://weathernews.jp/wnl/caster/fukuyoshi.html"
-    },
-    {
-      "time": "14:00",
       "caster": "川畑 玲",
       "status": "confirmed",
-      "program": "ウェザーニュースLiVE・アフタヌーン",
+      "program": "ウェザーニュースLiVE・コーヒータイム",
       "profile_url": "https://weathernews.jp/wnl/caster/kawabata.html"
     },
     {
+      "time": "14:00",
+      "caster": "青原 桃香",
+      "status": "confirmed",
+      "program": "ウェザーニュースLiVE・アフタヌーン",
+      "profile_url": "https://weathernews.jp/wnl/caster/aohara.html"
+    },
+    {
       "time": "17:00",
-      "caster": null,
-      "status": "undecided",
+      "caster": "駒木 結衣",
+      "status": "confirmed",
       "program": "ウェザーニュースLiVE・イブニング",
-      "profile_url": ""
+      "profile_url": "https://weathernews.jp/wnl/caster/komaki.html"
     },
     {
       "time": "20:00",
-      "caster": null,
-      "status": "undecided",
+      "caster": "小川 千奈",
+      "status": "confirmed",
       "program": "ウェザーニュースLiVE・ムーン",
-      "profile_url": ""
+      "profile_url": "https://weathernews.jp/wnl/caster/ogawa.html"
     }
   ],
   "full": [
     {
-      "time": "00:00",
-      "program": "ウェザーニュースLiVE",
-      "caster": null
-    },
-    {
       "time": "05:00",
       "program": "ウェザーニュースLiVE・モーニング",
-      "caster": "佐藤 剣慎",
-      "youtube": "https://youtu.be/hMPcKUfo-bI"
+      "caster": "佐藤 剣慎"
     },
     {
       "time": "08:00",
       "program": "ウェザーニュースLiVE・サンシャイン",
-      "caster": "福吉 貴文",
-      "youtube": "https://youtu.be/Bny4Vo9H-KI"
+      "caster": "福吉 貴文"
     },
     {
       "time": "11:00",
       "program": "ウェザーニュースLiVE・コーヒータイム",
-      "caster": "福吉 貴文",
-      "youtube": "https://youtu.be/L1L2WrdHq8I"
+      "caster": "川畑 玲"
     },
     {
       "time": "14:00",
       "program": "ウェザーニュースLiVE・アフタヌーン",
-      "caster": "川畑 玲",
-      "youtube": "https://youtu.be/L3IHVyQ3Uf4"
+      "caster": "青原 桃香"
     },
     {
       "time": "17:00",
       "program": "ウェザーニュースLiVE・イブニング",
-      "caster": null
+      "caster": "駒木 結衣"
     },
     {
       "time": "20:00",
       "program": "ウェザーニュースLiVE・ムーン",
-      "caster": null
+      "caster": "小川 千奈"
     },
     {
       "time": "23:00",
@@ -92,5 +83,5 @@
       "caster": null
     }
   ],
-  "timestamp": "2026-12-04T13:40:06.920199+09:00"
+  "timestamp": "2026-12-04T21:11:29.490579+09:00"
 }
