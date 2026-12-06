@@ -12,17 +12,17 @@
     },
     {
       "time": "08:00",
-      "caster": "田辺 真南葉",
+      "caster": "岡本 結子 リサ",
       "status": "confirmed",
       "program": "ウェザーニュースLiVE・サンシャイン",
-      "profile_url": "https://weathernews.jp/wnl/caster/tanabe.html"
+      "profile_url": "https://weathernews.jp/wnl/caster/okamoto.html"
     },
     {
       "time": "11:00",
-      "caster": "岡本 結子 リサ",
+      "caster": "田辺 真南葉",
       "status": "confirmed",
       "program": "ウェザーニュースLiVE・コーヒータイム",
-      "profile_url": "https://weathernews.jp/wnl/caster/okamoto.html"
+      "profile_url": "https://weathernews.jp/wnl/caster/tanabe.html"
     },
     {
       "time": "14:00",
@@ -60,12 +60,12 @@
     {
       "time": "08:00",
       "program": "ウェザーニュースLiVE・サンシャイン",
-      "caster": "田辺 真南葉"
+      "caster": "岡本 結子 リサ"
     },
     {
       "time": "11:00",
       "program": "ウェザーニュースLiVE・コーヒータイム",
-      "caster": "岡本 結子 リサ"
+      "caster": "田辺 真南葉"
     },
     {
       "time": "14:00",
@@ -88,5 +88,5 @@
       "caster": null
     }
   ],
-  "timestamp": "2026-12-07T00:20:06.618839+09:00"
+  "timestamp": "2026-12-07T00:42:39.019846+09:00"
 }
