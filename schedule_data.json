@@ -1,21 +1,21 @@
 {
-  "target_date": "2026-12-14",
-  "target_date_str": "2026年12月14日",
-  "announced_date": "2026-12-14",
+  "target_date": "2026-12-15",
+  "target_date_str": "2026年12月15日",
+  "announced_date": "2026-12-15",
   "tweeted": [
     {
       "time": "05:00",
-      "caster": "魚住 茉由",
+      "caster": "佐藤 剣慎",
       "status": "confirmed",
       "program": "ウェザーニュースLiVE・モーニング",
-      "profile_url": "https://weathernews.jp/wnl/caster/uozumi.html"
+      "profile_url": "https://weathernews.jp/wnl/caster/sato.html"
     },
     {
       "time": "08:00",
-      "caster": "佐藤 剣慎",
+      "caster": "白井 ゆかり",
       "status": "confirmed",
       "program": "ウェザーニュースLiVE・サンシャイン",
-      "profile_url": "https://weathernews.jp/wnl/caster/sato.html"
+      "profile_url": "https://weathernews.jp/wnl/caster/shirai.html"
     },
     {
       "time": "11:00",
@@ -26,67 +26,56 @@
     },
     {
       "time": "14:00",
-      "caster": "小林 李衣奈",
-      "status": "confirmed",
-      "program": "ウェザーニュースLiVE・アフタヌーン",
-      "profile_url": "https://weathernews.jp/wnl/caster/kobayashi.html"
-    },
-    {
-      "time": "17:00",
       "caster": "駒木 結衣",
       "status": "confirmed",
-      "program": "ウェザーニュースLiVE・イブニング",
+      "program": "ウェザーニュースLiVE・アフタヌーン",
       "profile_url": "https://weathernews.jp/wnl/caster/komaki.html"
     },
     {
-      "time": "20:00",
+      "time": "17:00",
       "caster": "戸北 美月",
       "status": "confirmed",
-      "program": "ウェザーニュースLiVE・ムーン",
+      "program": "ウェザーニュースLiVE・イブニング",
       "profile_url": "https://weathernews.jp/wnl/caster/tokita.html"
+    },
+    {
+      "time": "20:00",
+      "caster": "小林 李衣奈",
+      "status": "confirmed",
+      "program": "ウェザーニュースLiVE・ムーン",
+      "profile_url": "https://weathernews.jp/wnl/caster/kobayashi.html"
     }
   ],
   "full": [
     {
-      "time": "00:00",
-      "program": "ウェザーニュースLiVE",
-      "caster": null
-    },
-    {
       "time": "05:00",
       "program": "ウェザーニュースLiVE・モーニング",
-      "caster": "魚住 茉由",
-      "youtube": "https://youtu.be/FdU9zTEKGBc"
+      "caster": "佐藤 剣慎"
     },
     {
       "time": "08:00",
       "program": "ウェザーニュースLiVE・サンシャイン",
-      "caster": "佐藤 剣慎",
-      "youtube": "https://youtu.be/L2hmA-VHyy8"
+      "caster": "白井 ゆかり"
     },
     {
       "time": "11:00",
       "program": "ウェザーニュースLiVE・コーヒータイム",
-      "caster": "青原 桃香",
-      "youtube": "https://youtu.be/j9XcRWB6ZGg"
+      "caster": "青原 桃香"
     },
     {
       "time": "14:00",
       "program": "ウェザーニュースLiVE・アフタヌーン",
-      "caster": "小林 李衣奈",
-      "youtube": "https://youtu.be/x1aCNPvx6qI"
+      "caster": "駒木 結衣"
     },
     {
       "time": "17:00",
       "program": "ウェザーニュースLiVE・イブニング",
-      "caster": "駒木 結衣",
-      "youtube": "https://youtu.be/5Wi03Q3F1dw"
+      "caster": "戸北 美月"
     },
     {
       "time": "20:00",
       "program": "ウェザーニュースLiVE・ムーン",
-      "caster": "戸北 美月",
-      "youtube": "https://youtu.be/SUYlxi5_GKE"
+      "caster": "小林 李衣奈"
     },
     {
       "time": "23:00",
@@ -94,5 +83,5 @@
       "caster": null
     }
   ],
-  "timestamp": "2026-12-14T20:00:07.012227+09:00"
+  "timestamp": "2026-12-14T21:01:56.800631+09:00"
 }
