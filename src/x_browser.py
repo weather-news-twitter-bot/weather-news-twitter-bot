@@ -102,8 +102,20 @@ def close_browser() -> None:
 
 
 # ============================ 画面操作 ============================
+# ★入力欄と投稿ボタンの目印★（2026-12-16）
+# X の投稿画面から data-testid がほぼ消えた。入力欄は `div[data-testid=
+# "tweetTextarea_0"]` から素の <textarea aria-label="いまどうしてる?"> に、投稿
+# ボタンは `button[data-testid="tweetButton"]` から文字が「ポスト」だけの button
+# になった。21:00〜22:20 の告知が5回続けて「入力欄が出ない」で落ちた。
+# 投稿画面の裏にはホームの入力欄（同じ textarea・同じ「ポスト」ボタン）も
+# 居るので、必ず窓（role=dialog）の中に絞る。古い形は控えに残す。
+COMPOSE_BOX = ('[role="dialog"] textarea, '
+               'div[data-testid="tweetTextarea_0"]')
+SEND_TEXT = re.compile(r"^\s*(ポスト|ポストする|Post)\s*$")
+
+
 def type_text(page, text: str) -> None:
-    box = page.locator('div[data-testid="tweetTextarea_0"]').first
+    box = page.locator(COMPOSE_BOX).first
     # NAS（ARM）では投稿画面が描かれるまで 15〜20 秒かかるので長めに待つ
     box.wait_for(state="visible", timeout=60000)
     # 見えてから押せるまでも待つ（2026-09-20 21:00、click の既定 30秒 で切れて
@@ -131,9 +143,14 @@ def click_send(page, timeout_ms: int = 60000) -> bool:
     """
     waited = 0
     while waited < timeout_ms:
-        for name in ("tweetButton", "tweetButtonInline"):
+        cands = (
+            lambda: page.locator('[role="dialog"] button', has_text=SEND_TEXT).last,
+            lambda: page.locator('button[data-testid="tweetButton"]').first,
+            lambda: page.locator('button[data-testid="tweetButtonInline"]').first,
+        )
+        for make in cands:
             try:
-                btn = page.locator(f'button[data-testid="{name}"]').first
+                btn = make()
                 if btn.count() and btn.is_enabled():
                     btn.click(timeout=15000)
                     return True
