@@ -121,16 +121,58 @@ def type_text(page, text: str) -> None:
     # 見えてから押せるまでも待つ（2026-09-20 21:00、click の既定 30秒 で切れて
     # その回の告知が丸ごと落ち、20分後の回に回った）
     box.click(timeout=60000)
-    # 改行は Enter だと送信に割り当たることがあるので、行ごとに入れる
-    for i, line in enumerate(text.split("\n")):
-        if i:
-            page.keyboard.press("Shift+Enter")
-        if line:
-            page.keyboard.type(line, delay=6)
-    # 末尾がハッシュタグだと候補の吹き出しが出たままになり、投稿ボタンが押せない
-    # （Playwright が「安定していない」と判断して待ち続ける）。空白1つで閉じる。
-    # 末尾の空白は X 側で落ちるので本文は変わらない。
-    page.keyboard.type(" ")
+    # ★本文は一度にまとめて入れ、押す前に中身を照らし合わせる★（2026-12-16）
+    # 入力欄が素の textarea になった最初の回（23:00）、1文字ずつ打った本文が
+    # 「08:00- 田辺真南葉」の行で切れたまま投稿され、固定までされた。NAS が重い間に
+    # 打った分が落ちる。insert_text は IME の確定と同じ1回の入力で全文を送るので
+    # 途中で欠けない（fill は値は入るが X が入力と受け取らず、投稿ボタンが押せる
+    # ようにならなかった。同日 NAS で確認）。合わなければ
+    # 入れ直し、それでも合わなければ投稿しない（切れた告知を出すより、落ちて
+    # 20分後の回に回す方がよい）。
+    # 末尾の空白1つ: 末尾がハッシュタグだと候補の吹き出しが出たままになり、投稿
+    # ボタンが押せない。空白は X 側で落ちるので本文は変わらない。
+    want = text + " "
+    for attempt in range(3):
+        if attempt:
+            box.click(timeout=60000)
+            page.keyboard.press("Control+A")
+            page.keyboard.press("Delete")
+        # 開いた直後は入力欄に焦点が無く、全文が入らない（0字）ことがあった
+        box.focus()
+        page.keyboard.insert_text(text)
+        # insert_text だけでは投稿ボタンが押せるようにならず、本物のキーを押すと
+        # 押せるようになる。ページを開いた直後の1回目は空白キーでも足りないことが
+        # あった（同日 NAS で5通り比べた）。押せるようになるまで「x を打って消す」
+        # を繰り返す（中身は変わらない）。
+        page.keyboard.type(" ")
+        for _ in range(6):
+            page.wait_for_timeout(1500)
+            if _send_enabled(page):
+                break
+            page.keyboard.type("x")
+            page.wait_for_timeout(500)
+            page.keyboard.press("Backspace")
+        got = _box_value(box)
+        if got.strip() == text.strip():
+            return
+        _log(f"入力欄の中身が本文と合いません（{attempt + 1}回目・{len(got)}/{len(want)}字）")
+    raise RuntimeError("入力欄に本文を入れられません（中身が合わないので投稿しません）")
+
+
+def _send_enabled(page) -> bool:
+    try:
+        btn = page.locator('[role="dialog"] button', has_text=SEND_TEXT).last
+        return bool(btn.count()) and btn.is_enabled(timeout=10000)
+    except Exception:
+        return False
+
+
+def _box_value(box) -> str:
+    """入力欄の中身。textarea は value、古い形（contenteditable の div）は文字。"""
+    try:
+        return box.input_value(timeout=30000)
+    except Exception:
+        return box.inner_text(timeout=30000)
 
 
 def click_send(page, timeout_ms: int = 60000) -> bool:
