@@ -118,9 +118,13 @@ def type_text(page, text: str) -> None:
     box = page.locator(COMPOSE_BOX).first
     # NAS（ARM）では投稿画面が描かれるまで 15〜20 秒かかるので長めに待つ
     box.wait_for(state="visible", timeout=60000)
-    # 見えてから押せるまでも待つ（2026-09-20 21:00、click の既定 30秒 で切れて
-    # その回の告知が丸ごと落ち、20分後の回に回った）
-    box.click(timeout=60000)
+    # ★入力欄はクリックしない。焦点を当てるだけ★（2026-12-18）
+    # 投稿画面は出た後に同じ住所（compose/post）へもう一度移動する。その前に
+    # click すると、Playwright がその移動の終わりを待って 60 秒で切れた
+    # （21:20・21:40 の告知が落ちた。no_wait_after を付けても止まった）。
+    # focus は移動を待たず、そのまま insert_text で全文が入り、投稿ボタンも
+    # 押せるようになった（同日 NAS で確認）。2回目の移動で本文が消えても、
+    # 下の照らし合わせで「合わない」と気づいて入れ直す。
     # ★本文は一度にまとめて入れ、押す前に中身を照らし合わせる★（2026-12-16）
     # 入力欄が素の textarea になった最初の回（23:00）、1文字ずつ打った本文が
     # 「08:00- 田辺真南葉」の行で切れたまま投稿され、固定までされた。NAS が重い間に
@@ -134,11 +138,13 @@ def type_text(page, text: str) -> None:
     want = text + " "
     for attempt in range(3):
         if attempt:
-            box.click(timeout=60000)
+            page.wait_for_timeout(3000)
+            box.wait_for(state="visible", timeout=60000)
+            box.focus(timeout=60000)
             page.keyboard.press("Control+A")
             page.keyboard.press("Delete")
         # 開いた直後は入力欄に焦点が無く、全文が入らない（0字）ことがあった
-        box.focus()
+        box.focus(timeout=60000)
         page.keyboard.insert_text(text)
         # insert_text だけでは投稿ボタンが押せるようにならず、本物のキーを押すと
         # 押せるようになる。ページを開いた直後の1回目は空白キーでも足りないことが
