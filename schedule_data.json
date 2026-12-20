@@ -50,7 +50,7 @@
     {
       "time": "00:00",
       "program": "ウェザーニュースLiVE",
-      "caster": "福吉 貴文"
+      "caster": null
     },
     {
       "time": "05:00",
@@ -61,7 +61,8 @@
     {
       "time": "08:00",
       "program": "ウェザーニュースLiVE・サンシャイン",
-      "caster": "魚住 茉由"
+      "caster": "魚住 茉由",
+      "youtube": "https://youtu.be/5dVxkA-naaA"
     },
     {
       "time": "11:00",
@@ -89,5 +90,5 @@
       "caster": null
     }
   ],
-  "timestamp": "2026-12-21T05:00:05.645168+09:00"
+  "timestamp": "2026-12-21T08:20:06.237012+09:00"
 }
