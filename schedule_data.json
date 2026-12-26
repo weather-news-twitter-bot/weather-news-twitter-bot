@@ -1,92 +1,81 @@
 {
-  "target_date": "2026-12-26",
-  "target_date_str": "2026年12月26日",
-  "announced_date": "2026-12-26",
+  "target_date": "2026-12-27",
+  "target_date_str": "2026年12月27日",
+  "announced_date": "2026-12-27",
   "tweeted": [
     {
       "time": "05:00",
-      "caster": "田辺 真南葉",
-      "status": "confirmed",
-      "program": "ウェザーニュースLiVE・モーニング",
-      "profile_url": "https://weathernews.jp/wnl/caster/tanabe.html"
-    },
-    {
-      "time": "08:00",
       "caster": "魚住 茉由",
       "status": "confirmed",
-      "program": "ウェザーニュースLiVE・サンシャイン",
+      "program": "ウェザーニュースLiVE・モーニング",
       "profile_url": "https://weathernews.jp/wnl/caster/uozumi.html"
     },
     {
+      "time": "08:00",
+      "caster": "松本 真央",
+      "status": "confirmed",
+      "program": "ウェザーニュースLiVE・サンシャイン",
+      "profile_url": "https://weathernews.jp/wnl/caster/matsumoto.html"
+    },
+    {
       "time": "11:00",
-      "caster": "駒木 結衣",
-      "status": "confirmed",
-      "program": "ウェザーニュースLiVE・コーヒータイム",
-      "profile_url": "https://weathernews.jp/wnl/caster/komaki.html"
-    },
-    {
-      "time": "14:00",
-      "caster": "小林 李衣奈",
-      "status": "confirmed",
-      "program": "ウェザーニュースLiVE・アフタヌーン",
-      "profile_url": "https://weathernews.jp/wnl/caster/kobayashi.html"
-    },
-    {
-      "time": "17:00",
       "caster": "青原 桃香",
       "status": "confirmed",
-      "program": "ウェザーニュースLiVE・イブニング",
+      "program": "ウェザーニュースLiVE・コーヒータイム",
       "profile_url": "https://weathernews.jp/wnl/caster/aohara.html"
     },
     {
-      "time": "20:00",
+      "time": "14:00",
+      "caster": "小川 千奈",
+      "status": "confirmed",
+      "program": "ウェザーニュースLiVE・アフタヌーン",
+      "profile_url": "https://weathernews.jp/wnl/caster/ogawa.html"
+    },
+    {
+      "time": "17:00",
       "caster": "山岸 愛梨",
       "status": "confirmed",
-      "program": "ウェザーニュースLiVE・ムーン",
+      "program": "ウェザーニュースLiVE・イブニング",
       "profile_url": "https://weathernews.jp/wnl/caster/yamagishi.html"
+    },
+    {
+      "time": "20:00",
+      "caster": "小林 李衣奈",
+      "status": "confirmed",
+      "program": "ウェザーニュースLiVE・ムーン",
+      "profile_url": "https://weathernews.jp/wnl/caster/kobayashi.html"
     }
   ],
   "full": [
     {
-      "time": "00:00",
-      "program": "ウェザーニュースLiVE",
-      "caster": null
-    },
-    {
       "time": "05:00",
       "program": "ウェザーニュースLiVE・モーニング",
-      "caster": "田辺 真南葉",
-      "youtube": "https://youtu.be/fN7RVp513mc"
+      "caster": "魚住 茉由"
     },
     {
       "time": "08:00",
       "program": "ウェザーニュースLiVE・サンシャイン",
-      "caster": "魚住 茉由",
-      "youtube": "https://youtu.be/xpmk0azdIqc"
+      "caster": "松本 真央"
     },
     {
       "time": "11:00",
       "program": "ウェザーニュースLiVE・コーヒータイム",
-      "caster": "駒木 結衣",
-      "youtube": "https://youtu.be/3R6wV6clua0"
+      "caster": "青原 桃香"
     },
     {
       "time": "14:00",
       "program": "ウェザーニュースLiVE・アフタヌーン",
-      "caster": "小林 李衣奈",
-      "youtube": "https://youtu.be/OjSDEKnOzvs"
+      "caster": "小川 千奈"
     },
     {
       "time": "17:00",
       "program": "ウェザーニュースLiVE・イブニング",
-      "caster": "青原 桃香",
-      "youtube": "https://youtu.be/cfopxl6HZ3E"
+      "caster": "山岸 愛梨"
     },
     {
       "time": "20:00",
       "program": "ウェザーニュースLiVE・ムーン",
-      "caster": "山岸 愛梨",
-      "youtube": "https://youtu.be/1Vd9pm0Ww54"
+      "caster": "小林 李衣奈"
     },
     {
       "time": "23:00",
@@ -94,5 +83,5 @@
       "caster": null
     }
   ],
-  "timestamp": "2026-12-26T19:40:06.803522+09:00"
+  "timestamp": "2026-12-26T21:42:21.132817+09:00"
 }
